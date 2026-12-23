@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "spaghetti-pomodoro",
+    "dishName": "Spaghetti Pomodoro",
+    "pexelsId": 18411462,
+    "pageUrl": "https://www.pexels.com/photo/spaghetti-with-tomato-sauce-sprinkled-with-parmesan-and-topped-with-a-basil-leaves-18411462/",
+    "photographer": "Nadin Sh",
+    "photographerUrl": "https://www.pexels.com/@nadin-sh-78971847/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Thin spaghetti in tomato sauce with cherry tomatoes, grated parmesan and a basil sprig in a speckled cream rim bowl. Clearly spaghetti pomodoro; the description should mention parmesan.",
+    "lookNotes": "Portrait 2000x2667, about 45 degree angle, warm light, but background is busy (amber quilted chair, cutlery on napkin, woven mat) rather than dark and neutral. Crop square on the bowl (lower-middle) and darken or vignette the surroundings.",
+    "confidence": "medium"
+  },
+  {
+    "slug": "rigatoni-arrabbiata",
+    "dishName": "Rigatoni Arrabbiata",
+    "pexelsId": 14930715,
+    "pageUrl": "https://www.pexels.com/photo/a-plate-of-pasta-with-sauce-and-cheese-14930715/",
+    "photographer": "Shameel Mukkath",
+    "photographerUrl": "https://www.pexels.com/@shameel-mukkath-3421394/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Rigatoni in an orange-red tomato sauce with grated parmesan and chopped parsley in a dark grey rimmed bowl. Sauce looks slightly creamy rather than fiery arrabbiata; no visible chili. Description should say parsley and pecorino/parmesan, not chili flakes.",
+    "lookNotes": "Landscape 2000x1333, about 30-45 degree angle, neutral grey wall background, soft light. Dry pasta pieces and flour at the frame edges (side props). Square crop on the bowl works.",
+    "confidence": "medium"
+  },
+  {
+    "slug": "tagliatelle-ragu",
+    "dishName": "Tagliatelle al Ragu",
+    "pexelsId": 12260179,
+    "pageUrl": "https://www.pexels.com/photo/food-on-table-at-restaurant-12260179/",
+    "photographer": "Anastasia Ilina-Makarova",
+    "photographerUrl": "https://www.pexels.com/@anastasia-ilina-makarova-140436704/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Unmistakable egg tagliatelle ribbons twirled over meat ragu, with parmesan and a thyme sprig, in a wide white-washed plate. Best dish match of the set.",
+    "lookNotes": "Portrait 2000x2667, about 30 degree angle, daylight restaurant table, NOT dark: wine glass, carafe and red pepper mills fill the background. Crop tightly on the plate (bottom ~35% of frame, a landscape crop) and grade darker/warmer. Weakest on look consistency.",
+    "confidence": "medium"
+  },
+  {
+    "slug": "gnocchi-pesto",
+    "dishName": "Gnocchi (no pesto photo found on Pexels; this one is gnocchi with meat ragu)",
+    "pexelsId": 38740945,
+    "pageUrl": "https://www.pexels.com/photo/delicious-homemade-gnocchi-with-meat-sauce-38740945/",
+    "photographer": "Maryam Afana",
+    "photographerUrl": "https://www.pexels.com/@maryamafana/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Potato gnocchi in a meat ragu with fresh parsley and grated parmesan, in a white bowl. NO pesto: ten or more pesto searches returned only pesto pasta, never gnocchi. Rename the dish to Gnocchi al Ragu (or Gnocchi alla Bolognese). This duplicates the ragu theme of tagliatelle-ragu. File is saved as gnocchi-pesto.jpg only to match the requested slug; rename it.",
+    "lookNotes": "Portrait 2000x1600-ish, overhead close-up, filling the frame, light grey granite and white plate, bright (not dark). Square crop is easy.",
+    "confidence": "low"
+  },
+  {
+    "slug": "gnocchi-alt-pomodoro",
+    "dishName": "Baked Gnocchi al Pomodoro (alternative for the gnocchi slot)",
+    "pexelsId": 11889305,
+    "pageUrl": "https://www.pexels.com/photo/appetizing-tomato-and-pasta-bake-with-olive-oil-11889305/",
+    "photographer": "not fetched",
+    "photographerUrl": "",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Gnocchi baked in tomato sauce with basil and parmesan in a white casserole, overhead. Fits the dark look well but a bottle with a readable Giuliano Tartufi label sits at the right edge, which breaks the no-brand rule and cannot be cropped out without cutting the dish. Saved as alt-gnocchi-11889305.jpg. Use only if retouched.",
+    "lookNotes": "Portrait 2000x2500, overhead, black wood background, moody. Best look match, but the branded bottle is a problem.",
+    "confidence": "low"
+  },
+  {
+    "slug": "story-oven",
+    "dishName": "Story: wood-fired kitchen",
+    "pexelsId": 18126715,
+    "pageUrl": "https://www.pexels.com/photo/pizza-in-oven-18126715/",
+    "photographer": "Joshua Plattner",
+    "photographerUrl": "https://www.pexels.com/@joshua-plattner-706101074/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Inside a brick wood-fired oven: big log fire with tall flames and glowing embers, three raw pizzas on the hearth in front. No people, no text.",
+    "lookNotes": "Landscape. Saved at 2000x1333 (original is 6000x4000, so a larger download is possible). Dark, intense orange and amber light. Fits the story section and hero light effects.",
+    "confidence": "high"
+  }
+]

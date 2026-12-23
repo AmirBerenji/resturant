@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "arancini",
+    "dishName": "Arancini",
+    "pexelsId": 38594632,
+    "pageUrl": "https://www.pexels.com/photo/crispy-fried-arancini-with-cheese-and-basil-38594632/",
+    "photographer": "Amine Kübranur Çakıroğlu",
+    "photographerUrl": "https://www.pexels.com/@kubranurcakiroglu/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Golden breadcrumbed arancini in a black cast-iron dish with yellow cheese/saffron sauce, parmesan and a basil sprig. Not cut open; describe as topped with melted cheese and basil.",
+    "lookNotes": "Near top-down, dark vessel, warm light, tight crop (square-crop OK).",
+    "confidence": "medium"
+  },
+  {
+    "slug": "caprese-burrata",
+    "dishName": "Caprese Burrata",
+    "pexelsId": 22882531,
+    "pageUrl": "https://www.pexels.com/photo/burrata-cheese-with-tomatoes-and-basil-22882531/",
+    "photographer": "Nadin Sh",
+    "photographerUrl": "https://www.pexels.com/@nadin-sh-78971847/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Whole burrata with cherry tomatoes, basil and pepper in a white ruffled bowl. Tomatoes are cherry/halved, not sliced.",
+    "lookNotes": "45 degrees, bowl centered, dark wooden restaurant background (blurred), warm light; bowl is white so slightly brighter than others.",
+    "confidence": "high"
+  },
+  {
+    "slug": "rosemary-fries",
+    "dishName": "Rosemary Fries",
+    "pexelsId": 5836999,
+    "pageUrl": "https://www.pexels.com/photo/french-fries-in-a-ceramic-bowl-5836999/",
+    "photographer": "Roman Odintsov",
+    "photographerUrl": "https://www.pexels.com/@roman-odintsov/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Thin fries seasoned with dried herbs/salt in a white bowl. Herbs not clearly rosemary.",
+    "lookNotes": "Overhead, dark slate/stone surface, moody warm light, bowl centered with margin.",
+    "confidence": "medium"
+  },
+  {
+    "slug": "calamari-fritti",
+    "dishName": "Calamari Fritti",
+    "pexelsId": 8696536,
+    "pageUrl": "https://www.pexels.com/photo/fried-calamari-on-an-earthenware-8696536/",
+    "photographer": "Farhad Ibrahimzade",
+    "photographerUrl": "https://www.pexels.com/@farhad/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Golden fried calamari rings on a black slate board with frisee salad and a red sweet-chili dip. No lemon visible; rings in a diagonal row, not centered.",
+    "lookNotes": "Overhead, black slate on beige woven mat (background light neutral, not dark), even light.",
+    "confidence": "medium"
+  },
+  {
+    "slug": "tiramisu",
+    "dishName": "Tiramisu",
+    "pexelsId": 27305272,
+    "pageUrl": "https://www.pexels.com/photo/a-piece-of-tiramisu-on-a-plate-27305272/",
+    "photographer": "Valeria Boltneva",
+    "photographerUrl": "https://www.pexels.com/@valeriya/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Clear tiramisu slice with cocoa dusting and visible savoiardi layers on a grey plate.",
+    "lookNotes": "About 45 degrees, dark blurred background, warm moody light, centered.",
+    "confidence": "high"
+  },
+  {
+    "slug": "panna-cotta",
+    "dishName": "Panna Cotta",
+    "pexelsId": 15735978,
+    "pageUrl": "https://www.pexels.com/photo/caramel-custard-on-a-plate-15735978/",
+    "photographer": "Gabriel Lima",
+    "photographerUrl": "https://www.pexels.com/@gabriel-lima-865460/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Pexels titles it caramel custard; a pale set cream dessert cut with a spoon, orange passion-fruit-style sauce. Reads as panna cotta with passion fruit sauce; change card text from berry sauce to passion-fruit, or rename to flan/creme caramel. No true panna cotta with berries on dark found.",
+    "lookNotes": "About 45 degrees, white plate on dark wood, warm light.",
+    "confidence": "low"
+  },
+  {
+    "slug": "affogato",
+    "dishName": "Affogato",
+    "pexelsId": 12914800,
+    "pageUrl": "https://www.pexels.com/photo/close-up-shot-of-a-glass-of-affogato-12914800/",
+    "photographer": "Domenik drz",
+    "photographerUrl": "https://www.pexels.com/@domenik-drz-153181248/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Ice cream scoops in a martini glass with espresso poured from a small white pitcher above (pitcher cropped at top). Ice cream looks caramel/biscuit-toned, not pure vanilla.",
+    "lookNotes": "Side view, near-black background, dramatic warm light; portrait, subject centered.",
+    "confidence": "medium"
+  },
+  {
+    "slug": "limonata-basilico",
+    "dishName": "Limonata al Basilico",
+    "pexelsId": 8679352,
+    "pageUrl": "https://www.pexels.com/photo/cocktail-drink-in-clear-glass-with-slice-of-lemon-8679352/",
+    "photographer": "Timur Weber",
+    "photographerUrl": "https://www.pexels.com/@timur-weber/",
+    "license": "Pexels License (free for commercial use)",
+    "matchNotes": "Pale lemon-lime drink with ice, lemon slice and a thyme/herb sprig, being poured in. Herb is not basil; describe as lemon and herb. May be a cocktail.",
+    "lookNotes": "Slightly above eye level, black marble surface, dark background, cool-neutral light.",
+    "confidence": "low"
+  }
+]

@@ -1,0 +1,2 @@
+# Netlify / Cloudflare Pages: real files win, everything else gets the app (client routing shows the 404 page).
+/*    /404.html   404
