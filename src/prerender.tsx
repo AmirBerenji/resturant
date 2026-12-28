@@ -34,6 +34,7 @@ export function pages(): PageMeta[] {
       title: 'Menu | Forno & Brace',
       description: `The full Forno & Brace menu: ${MENU.length} burgers, pizzas, pastas, starters and desserts. Filter by category, search, or show vegetarian and spicy dishes.`,
     },
+    { path: '/ar-menu', title: '3D & AR menu | Forno & Brace', description: 'See selected dishes in 3D and place them on your table with augmented reality, then order from the regular menu.' },
     { path: '/checkout', title: 'Checkout | Forno & Brace', description: 'Check out your Forno & Brace order for dine-in, pickup or delivery.', noindex: true },
     ...MENU.map((m) => ({ path: `/menu/${m.id}`, title: `${m.name} | Forno & Brace`, description: m.description })),
   ]

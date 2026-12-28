@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { Link, useParams, useViewTransitionState } from 'react-router'
 import { ALLERGEN_LABEL, CATEGORIES, getItem, IMAGE_SIZE, IMAGE_WIDTHS, itemImage, type MenuItem } from '../data/menu'
 import { priceOf, useCart } from '../lib/cart'
@@ -8,6 +8,9 @@ import { motionOK } from '../lib/motion'
 import { Back, Clock, Leaf, Minus, Plus, SpiceMeter } from '../components/icons'
 import Photo from '../components/Photo'
 import NotFound from './NotFound'
+
+// Loaded only when a customer opens the 3D view.
+const ArViewer = lazy(() => import('../components/ArViewer'))
 
 export default function DishPage() {
   const { slug } = useParams()
@@ -21,6 +24,7 @@ function Dish({ item }: { item: MenuItem }) {
   const [sizeId, setSizeId] = useState(item.sizes[0].id)
   const [extraIds, setExtraIds] = useState<string[]>([])
   const [qty, setQty] = useState(1)
+  const [view3d, setView3d] = useState(false)
   const morphing = useViewTransitionState(`/menu/${item.id}`)
   const { unit } = priceOf(item, sizeId, extraIds)
   const category = CATEGORIES.find((c) => c.id === item.category)!
@@ -40,12 +44,27 @@ function Dish({ item }: { item: MenuItem }) {
         </nav>
 
         <div className="dish-page">
+          <div className="dish-page-media">
+            {view3d && item.ar ? (
+              <Suspense fallback={<div className="ar-skel" role="status"><span className="spinner" aria-hidden="true" />Loading 3D viewer…</div>}>
+                <ArViewer item={item} model={item.ar} onClose={() => setView3d(false)} />
+              </Suspense>
+            ) : (
+              <>
           <div className="dish-page-photo">
-            <Photo
-              src={itemImage(item)} widths={IMAGE_WIDTHS} width={IMAGE_SIZE.width} height={IMAGE_SIZE.height}
-              sizes="(min-width: 900px) 50vw, 100vw" alt={item.name} priority
-              style={morphing ? { viewTransitionName: 'dish-photo' } : undefined}
-            />
+                <Photo
+                  src={itemImage(item)} widths={IMAGE_WIDTHS} width={IMAGE_SIZE.width} height={IMAGE_SIZE.height}
+                  sizes="(min-width: 900px) 50vw, 100vw" alt={item.name} priority
+                  style={morphing ? { viewTransitionName: 'dish-photo' } : undefined}
+                />
+              </div>
+                {item.ar && (
+                  <button type="button" className="btn btn-ghost ar-open" onClick={() => setView3d(true)}>
+                    <span aria-hidden="true">◈</span> View in 3D / AR
+                  </button>
+                )}
+              </>
+            )}
           </div>
 
           <div className="dish-page-body">

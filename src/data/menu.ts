@@ -41,6 +41,19 @@ export interface MenuItem {
   image: string
   tag?: string
   signature?: boolean
+  /** Optional 3D / AR model. Items without it show no AR button. */
+  ar?: ArModel
+}
+
+export interface ArModel {
+  /** Binary glTF, real-world scale in metres (used by Android and the on-page 3D view) */
+  glb: string
+  /** Optional Apple AR Quick Look file. If omitted, iOS builds one from the GLB on the fly. */
+  usdz?: string
+  /** Real size in centimetres, shown to the customer. Must match the model's scale. */
+  dimensionsCm: { w: number; h: number; d: number }
+  /** What the model is, so nobody mistakes a demo for the real dish */
+  note: string
 }
 
 export const CATEGORIES: { id: CategoryId; label: string; blurb: string }[] = [
@@ -272,6 +285,12 @@ export const MENU: MenuItem[] = [
     allergens: [], calories: 120, spice: 0, vegetarian: true, prepMinutes: 3,
     sizes: [{ id: 'reg', label: 'Regular 12\u00a0oz', priceDelta: 0 }, { id: 'lg', label: 'Large 18\u00a0oz', priceDelta: 1.5 }],
     image: 'limonata-erbe', extras: [],
+    ar: {
+      glb: `${import.meta.env.BASE_URL}models/limonata-erbe-v2.glb`,
+      usdz: `${import.meta.env.BASE_URL}models/limonata-erbe-v2.usdz`,
+      dimensionsCm: { w: 11.2, h: 17.7, d: 8.4 },
+      note: 'Sample 3D model: a glass of sparkling lemonade with ice and a lemon slice, built from a reference image (glass about 15 cm tall). It is not a scan of the real drink.',
+    },
   },
 ]
 
