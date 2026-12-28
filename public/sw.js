@@ -19,7 +19,7 @@ self.addEventListener('install', (event) => {
     const chunks = []
     for (const url of assets.filter((u) => u.endsWith('.js'))) {
       const js = await (await fetch(url)).text()
-      for (const m of js.matchAll(/assets\/[A-Za-z0-9._-]+\.(?:js|css)/g)) chunks.push(new URL(m[0], scope).href)
+      for (const m of js.matchAll(/assets\/[A-Za-z0-9._-]+\.(?:js|css)/g)) if (!/model-viewer/.test(m[0])) chunks.push(new URL(m[0], scope).href) // the 3D viewer is large and optional: fetched on demand only
     }
     const fontUrls = []
     for (const url of assets.filter((u) => u.endsWith('.css'))) {
